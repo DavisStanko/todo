@@ -1,3 +1,6 @@
+# ToDo: a simple command-line tool to manage todo lists from the terminal.
+# Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+# License: GPL-3.0-only (see LICENSE.md).
 import os
 import sys
 
